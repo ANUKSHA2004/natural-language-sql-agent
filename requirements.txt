@@ -1,0 +1,8 @@
+
+ibm-watsonx-ai
+langchain
+langchain-ibm
+langchain-community
+mysql-connector-python
+python-dotenv
+sqlalchemy
